@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liv Tecnologia — Consultoria em Inteligência Artificial</title>
+  <meta name="description" content="Consultoria especializada em IA para empresas que querem liderar a próxima era digital. Automação Inteligente, Transformação Digital e Inteligência Analítica.">
+  <meta name="keywords" content="consultoria IA, inteligência artificial, automação inteligente, transformação digital, inteligência analítica, Brasil">
+  <meta property="og:title" content="Liv Tecnologia — Consultoria em Inteligência Artificial">
+  <meta property="og:description" content="Ajudamos empresas a adotar, escalar e extrair valor real da IA com pragmatismo, ética e resultados mensuráveis.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════ NAVBAR ══════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#inicio" class="navbar__logo">
+        <img src="assets/logo.png" alt="Liv Tecnologia" class="navbar__logo-img">
+      </a>
+      <nav class="navbar__nav" id="navbar-nav">
+        <a href="#sobre" class="navbar__link">Sobre</a>
+        <a href="#servicos" class="navbar__link">Serviços</a>
+        <a href="#abordagem" class="navbar__link">Abordagem</a>
+        <a href="#contato" class="navbar__link">Contato</a>
+      </nav>
+      <button class="btn btn--nav open-diag-modal" id="nav-cta">Solicitar Diagnóstico</button>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════ HERO ══════════════════ -->
+    <section id="inicio" class="hero">
+      <canvas id="neural-canvas"></canvas>
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+
+      <div class="hero__content">
+        <div class="hero__badge" data-reveal>
+          <span class="hero__badge-pulse"></span>
+          Consultoria em Inteligência Artificial
+        </div>
+
+        <h1 class="hero__title" data-reveal data-delay="100">
+          A inteligência<br>
+          <em>que transforma</em><br>
+          negócios.
+        </h1>
+
+        <p class="hero__subtitle" data-reveal data-delay="200">
+          Ajudamos empresas a adotar, escalar e extrair valor real da IA —<br class="hide-mobile">
+          com pragmatismo, ética e foco em resultados mensuráveis.
+        </p>
+
+        <div class="hero__ctas" data-reveal data-delay="300">
+          <button class="btn btn--primary open-diag-modal" id="hero-cta">
+            Solicitar Diagnóstico Gratuito
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <a href="#servicos" class="btn btn--ghost">Conheça os serviços</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll">
+        <div class="hero__scroll-line"></div>
+        <span>role para explorar</span>
+      </div>
+    </section>
+
+    <!-- ══════════════════ STATS ══════════════════ -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stats__item" data-reveal>
+            <div class="stats__number"><span class="counter" data-target="50">0</span>+</div>
+            <div class="stats__label">Projetos entregues</div>
+          </div>
+          <div class="stats__sep"></div>
+          <div class="stats__item" data-reveal data-delay="80">
+            <div class="stats__number"><span class="counter" data-target="98">0</span>%</div>
+            <div class="stats__label">Satisfação dos clientes</div>
+          </div>
+          <div class="stats__sep"></div>
+          <div class="stats__item" data-reveal data-delay="160">
+            <div class="stats__number"><span class="counter" data-target="3">0</span>+</div>
+            <div class="stats__label">Anos em IA aplicada</div>
+          </div>
+          <div class="stats__sep"></div>
+          <div class="stats__item" data-reveal data-delay="240">
+            <div class="stats__number"><span class="counter" data-target="20">0</span>+</div>
+            <div class="stats__label">Especialistas</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ ABOUT ══════════════════ -->
+    <section id="sobre" class="about">
+      <div class="container">
+        <div class="section-label" data-reveal>SOBRE NÓS</div>
+        <div class="about__grid">
+          <div class="about__content" data-reveal data-delay="100">
+            <h2 class="about__title">
+              Nascemos para IA.<br>
+              Crescemos com<br>
+              <em>seus resultados.</em>
+            </h2>
+            <div class="about__line"></div>
+            <p class="about__text">
+              A Liv Tecnologia é uma consultoria especializada no design, implementação e escala de soluções de Inteligência Artificial para empresas que precisam evoluir rapidamente — sem abrir mão da segurança e da ética.
+            </p>
+            <p class="about__text">
+              Nossa abordagem une profundidade técnica com visão estratégica de negócios. Não somos apenas desenvolvedores de IA — somos parceiros de transformação que entendem seus desafios e traçam caminhos claros para o futuro.
+            </p>
+            <div class="about__values">
+              <div class="about__value" data-reveal data-delay="250">
+                <div class="about__value-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div>
+                  <strong>IA Ética e Responsável</strong>
+                  <span>Sistemas transparentes, auditáveis e seguros</span>
+                </div>
+              </div>
+              <div class="about__value" data-reveal data-delay="300">
+                <div class="about__value-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+                <div>
+                  <strong>Resultados Mensuráveis</strong>
+                  <span>KPIs e ROI definidos desde o início</span>
+                </div>
+              </div>
+              <div class="about__value" data-reveal data-delay="350">
+                <div class="about__value-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                </div>
+                <div>
+                  <strong>Entrega em Semanas</strong>
+                  <span>Do diagnóstico ao valor real, sem burocracia</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about__media" data-reveal data-delay="200">
+            <div class="about__image-wrapper">
+              <img src="assets/img_sobre.png" alt="Conceito Neural Liv Tecnologia" class="about__image">
+              <div class="about__image-glow"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ VIDEO SECTION ══════════════════ -->
+    <section class="video-section">
+      <div class="video-section__bg">
+        <img src="assets/img_analitica.png" alt="Background Tech" class="video-section__player">
+        <div class="video-section__overlay"></div>
+      </div>
+      <div class="container relative">
+        <div class="video-section__content" data-reveal>
+          <h2>Acelere sua operação<br>na <em>velocidade do pensamento.</em></h2>
+          <p>Descubra como a Liv Tecnologia implementa fluxos autônomos que transformam o futuro do seu negócio.</p>
+          <button class="btn btn--play" aria-label="Assistir Vídeo Institucional">
+            <span class="btn--play-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span>Assistir Vídeo Manifesto</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ SERVICES ══════════════════ -->
+    <section id="servicos" class="services">
+      <div class="container">
+        <div class="section-label" data-reveal>NOSSOS SERVIÇOS</div>
+        <h2 class="section-title" data-reveal data-delay="100">
+          Três formas de transformar<br>
+          <em>sua empresa com IA.</em>
+        </h2>
+
+        <div class="services__list">
+
+          <article class="service-card" data-reveal data-delay="100">
+            <div class="service-card__num">01</div>
+            <div class="service-card__body">
+              <div class="service-card__icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="7" width="20" height="14" rx="1"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                  <circle cx="12" cy="14" r="2"/><path d="M12 12v-1M12 18v-1M9.17 12.59L8.5 12M15.5 12l-.67.59"/>
+                </svg>
+              </div>
+              <div class="service-card__text">
+                <h3>Consultoria de Automação Inteligente</h3>
+                <p>Automatize processos críticos com IA robótica e inteligente. Eliminamos ineficiências e liberamos sua equipe para trabalho de alto valor — com ROI mensurável desde o primeiro mês.</p>
+                <ul class="service-card__list">
+                  <li>RPA com Machine Learning integrado</li>
+                  <li>Automação de fluxos de decisão</li>
+                  <li>Integração com sistemas legados</li>
+                  <li>Monitoramento e melhoria contínua</li>
+                </ul>
+              </div>
+              <button class="service-card__cta open-diag-modal">
+                Solicitar diagnóstico
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal data-delay="150">
+            <div class="service-card__num">02</div>
+            <div class="service-card__body">
+              <div class="service-card__icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <div class="service-card__text">
+                <h3>Transformação Digital</h3>
+                <p>Reestruture sua operação do núcleo ao cliente. Desenhamos e executamos jornadas completas de transformação — integrando IA, nuvem e dados para criar vantagens competitivas duradouras.</p>
+                <ul class="service-card__list">
+                  <li>Roadmap estratégico de transformação</li>
+                  <li>Modernização do stack tecnológico</li>
+                  <li>IA integrada ao core do negócio</li>
+                  <li>Gestão de mudança e adoção</li>
+                </ul>
+              </div>
+              <button class="service-card__cta open-diag-modal">
+                Solicitar diagnóstico
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal data-delay="200">
+            <div class="service-card__num">03</div>
+            <div class="service-card__body">
+              <div class="service-card__icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+              </div>
+              <div class="service-card__text">
+                <h3>Inteligência Analítica</h3>
+                <p>Transforme dados em decisões estratégicas. Implantamos camadas analíticas avançadas que revelam oportunidades invisíveis, antecipam tendências e eliminam riscos antes que se tornem problemas.</p>
+                <ul class="service-card__list">
+                  <li>Business Intelligence avançado</li>
+                  <li>Modelos preditivos e prescritivos</li>
+                  <li>Dashboards executivos em tempo real</li>
+                  <li>Data governance e qualidade</li>
+                </ul>
+              </div>
+              <button class="service-card__cta open-diag-modal">
+                Solicitar diagnóstico
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ APPROACH ══════════════════ -->
+    <section id="abordagem" class="approach">
+      <div class="container">
+        <div class="section-label" data-reveal>NOSSA ABORDAGEM</div>
+        <h2 class="section-title" data-reveal data-delay="100">
+          Do diagnóstico à IA<br>
+          <em>integrada no seu negócio.</em>
+        </h2>
+
+        <div class="steps">
+          <div class="steps__track"></div>
+
+          <div class="steps__item" data-reveal data-delay="100">
+            <div class="steps__dot"><span>01</span></div>
+            <h3 class="steps__title">Diagnóstico</h3>
+            <p class="steps__desc">Mapeamos sua operação e identificamos oportunidades de IA com impacto imediato.</p>
+          </div>
+          <div class="steps__item" data-reveal data-delay="150">
+            <div class="steps__dot"><span>02</span></div>
+            <h3 class="steps__title">Estratégia</h3>
+            <p class="steps__desc">Roadmap claro e priorizado, com casos de uso validados e métricas de sucesso.</p>
+          </div>
+          <div class="steps__item" data-reveal data-delay="200">
+            <div class="steps__dot"><span>03</span></div>
+            <h3 class="steps__title">Arquitetura</h3>
+            <p class="steps__desc">Solução técnica ideal — modelos, dados e integração com seus sistemas atuais.</p>
+          </div>
+          <div class="steps__item" data-reveal data-delay="250">
+            <div class="steps__dot"><span>04</span></div>
+            <h3 class="steps__title">Implementação</h3>
+            <p class="steps__desc">Desenvolvemos em ciclos ágeis, com entregas rápidas e feedback contínuo.</p>
+          </div>
+          <div class="steps__item" data-reveal data-delay="300">
+            <div class="steps__dot"><span>05</span></div>
+            <h3 class="steps__title">Evolução</h3>
+            <p class="steps__desc">Monitoramos, otimizamos e expandimos as soluções para novas áreas do negócio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ WHY LIV ══════════════════ -->
+    <section class="why">
+      <div class="container">
+        <div class="section-label" data-reveal>POR QUE A LIV</div>
+        <h2 class="section-title" data-reveal data-delay="100">
+          Não somos mais uma consultoria.<br>
+          <em>Somos seus parceiros de resultado.</em>
+        </h2>
+        <div class="why__grid">
+          <div class="why__card" data-reveal data-delay="100">
+            <div class="why__icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <h3>Foco absoluto em resultados</h3>
+            <p>Não vendemos projetos. Entregamos transformação mensurável. Cada iniciativa tem KPIs definidos e accountability real desde o primeiro dia.</p>
+          </div>
+          <div class="why__card" data-reveal data-delay="170">
+            <div class="why__icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>IA centrada no ser humano</h3>
+            <p>Tecnologia que potencializa pessoas, não as substitui. Priorizamos adoção real, usabilidade e impacto positivo nas equipes.</p>
+          </div>
+          <div class="why__card" data-reveal data-delay="240">
+            <div class="why__icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Velocidade sem atalhos</h3>
+            <p>Do diagnóstico ao valor em semanas, não anos. Métodos ágeis que entregam rápido sem comprometer robustez ou segurança.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ CONTACT ══════════════════ -->
+    <section id="contato" class="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__info" data-reveal>
+            <div class="section-label section-label--light">FALE COM A GENTE</div>
+            <h2 class="contact__title">
+              Pronto para<br>
+              <em>transformar</em><br>
+              seu negócio?
+            </h2>
+            <p class="contact__sub">Agende um diagnóstico gratuito e descubra como a IA pode gerar resultados concretos para sua empresa.</p>
+            <div class="contact__details">
+              <div class="contact__detail">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.9 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.81 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l.93-.93a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 17.1v-.18z"/></svg>
+                <span>WhatsApp disponível</span>
+              </div>
+              <div class="contact__detail">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>contato@livtecnologia.com.br</span>
+              </div>
+              <div class="contact__detail">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Resposta em até 24 horas úteis</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap contact__form-wrap--cta" data-reveal data-delay="150" style="display: flex; flex-direction: column; justify-content: center; text-align: center;">
+            <h3 style="font-size: 1.5rem; color: #fff; margin-bottom: 1rem;">Iniciar Jornada</h3>
+            <p style="color: rgba(255,255,255,0.7); margin-bottom: 2rem; line-height: 1.6;">Seus concorrentes já estão explorando IA. Onde você estará amanhã? Agende um papo para descobrirmos juntos.</p>
+            <button class="btn btn--primary open-diag-modal" style="margin: 0 auto;">
+              Solicitar Diagnóstico Gratuito
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/logo.png" alt="Liv Tecnologia" class="footer__logo">
+          <p class="footer__tagline">Inteligência que transforma negócios.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Serviços</h4>
+          <a href="#servicos">Automação Inteligente</a>
+          <a href="#servicos">Transformação Digital</a>
+          <a href="#servicos">Inteligência Analítica</a>
+        </div>
+        <div class="footer__links">
+          <h4>Empresa</h4>
+          <a href="#sobre">Sobre nós</a>
+          <a href="#abordagem">Nossa abordagem</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div class="footer__links">
+          <h4>Contato</h4>
+          <a href="mailto:contato@livtecnologia.com.br">contato@livtecnologia.com.br</a>
+          <a href="https://wa.me/55" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Liv Tecnologia. Todos os direitos reservados.</p>
+        <p>CNPJ: XX.XXX.XXX/0001-XX</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/55" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale pelo WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- ══════════════════ VIDEO MODAL ══════════════════ -->
+  <div class="video-modal" id="video-modal">
+    <div class="video-modal__overlay" id="video-modal-close"></div>
+    <div class="video-modal__content">
+      <button class="video-modal__close-btn" id="video-modal-close-btn" aria-label="Fechar vídeo">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+      </button>
+      <div class="video-modal__iframe-container">
+        <!-- Iframe container -->
+        <iframe id="youtube-player" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ DIAGNOSTIC MODAL ══════════════════ -->
+  <div class="diag-modal" id="diag-modal">
+    <div class="diag-modal__overlay" id="diag-modal-overlay"></div>
+    <div class="diag-modal__container">
+      <button class="diag-modal__close" id="diag-modal-close" aria-label="Fechar formulário">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+      </button>
+
+      <form class="diag-modal__form" id="diag-form" novalidate>
+        <div class="form__group">
+          <label class="form__label" for="m-name">Nome</label>
+          <input type="text" id="m-name" name="name" class="form__input" placeholder="Seu nome completo" required>
+        </div>
+        
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label" for="m-email">Email corporativo</label>
+            <input type="email" id="m-email" name="email" class="form__input" placeholder="seu@empresa.com" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="m-phone">WhatsApp</label>
+            <input type="tel" id="m-phone" name="phone" class="form__input" placeholder="(11) 99999-9999">
+          </div>
+        </div>
+
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label" for="m-company">Empresa</label>
+            <input type="text" id="m-company" name="company" class="form__input" placeholder="Nome da empresa" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="m-role">Cargo</label>
+            <input type="text" id="m-role" name="role" class="form__input" placeholder="CEO, Diretor, etc." required>
+          </div>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="m-service">Tema do desafio</label>
+          <select id="m-service" name="service" class="form__input form__select" required>
+            <option value="" disabled selected>Selecione o tema principal</option>
+            <option value="automacao">Automação Inteligente</option>
+            <option value="transformacao">Transformação Digital</option>
+            <option value="analitica">Inteligência Analítica</option>
+            <option value="multiplos">Múltiplos temas</option>
+          </select>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="m-msg">Descreva brevemente o desafio <span style="font-weight:400; color:#888;">(opcional)</span></label>
+          <textarea id="m-msg" name="message" class="form__input form__textarea--diag" placeholder="O que está travando sua decisão?" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="modal-submit">Enviar diagnóstico</button>
+        <p class="form__note">Retorno inicial em até 1 dia útil. Confidencial.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
